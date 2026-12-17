@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Sĩ Đang — Web Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons for elegant icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Devicon for tech stack icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Dev<span>Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#resume">Học vấn</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="greeting">Xin chào,</p>
+            <h1 class="name">Tôi là <span class="highlight">Nguyễn Sĩ Đang</span></h1>
+            <p class="summary">Lập trình viên Web hướng tới phát triển ứng dụng Full-stack (Frontend &amp; Backend),
+                tập trung vào giao diện phản hồi nhanh, cấu trúc REST API rõ ràng và tối ưu cơ sở dữ liệu với
+                JavaScript/TypeScript, Node.js, PHP, MySQL và MongoDB.</p>
+
+            <div class="hero-stats">
+                <div class="stat-box glass-panel">
+                    <span class="stat-num">3+</span>
+                    <span class="stat-text">Dự án tiêu biểu</span>
+                </div>
+                <div class="stat-box glass-panel">
+                    <span class="stat-num">3.6/4</span>
+                    <span class="stat-text">GPA chuyên ngành</span>
+                </div>
+                <div class="stat-box glass-panel">
+                    <span class="stat-num">1+</span>
+                    <span class="stat-text">Năm kinh nghiệm</span>
+                </div>
+            </div>
+
+            <div class="hero-actions">
+                <a href="#contact" class="btn primary">Liên hệ <i class="ph ph-arrow-right"></i></a>
+                <a href="cv.pdf" class="btn secondary" download>Tải CV</a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="https://github.com/sidang29092004" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ph-fill ph-github-logo"></i></a>
+            </div>
+        </div>
+
+        <div class="hero-image-container">
+            <div class="phone-frame">
+                <img src="./profile.jpg" alt="Ảnh đại diện" class="profile-img">
+                <div class="floating-badge badge-top glass-panel">
+                    <i class="ph ph-device-mobile"></i> Chuẩn Responsive
+                </div>
+                <div class="floating-badge badge-bottom glass-panel">
+                    <i class="ph ph-code"></i> Clean Code
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-content">
+            <div class="about-image-container">
+                <div class="phone-frame about-phone">
+                    <img src="./profile.jpg" alt="Ảnh đại diện lập trình viên" class="profile-img">
+                    <div class="floating-badge badge-left-center"
+                        style="background: var(--accent); color: #fff; border: none;">
+                        <div class="exp-badge">
+                            <span class="exp-num">1+</span>
+                            <span class="exp-text">Năm kinh nghiệm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2 class="about-title">Về tôi</h2>
+                <p>Tôi là Nguyễn Sĩ Đang, sinh viên chuyên ngành Lập trình Web tại FPT Polytechnic - HCM (GPA 3.6/4).
+                    Tôi tập trung phát triển giao diện người dùng (Frontend) và hệ thống phía máy chủ (Backend), hướng
+                    tới các sản phẩm web vận hành ổn định và dễ bảo trì.</p>
+                <p>Trong các dự án thực tế, tôi tham gia xuyên suốt từ khâu phân tích yêu cầu, phác thảo Use Case và ERD,
+                    thiết kế cơ sở dữ liệu đến lập trình tính năng, kiểm thử và quản lý mã nguồn bằng Git/GitHub.</p>
+
+                <div class="about-contact-cards">
+                    <div class="contact-card">
+                        <i class="ph-fill ph-map-pin"></i>
+                        <div class="contact-card-info">
+                            <h4>Địa chỉ</h4>
+                            <p>Trung Mỹ Tây, TP. Hồ Chí Minh</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="ph-fill ph-phone"></i>
+                        <div class="contact-card-info">
+                            <h4>Số điện thoại</h4>
+                            <p><a href="tel:0968369384" class="contact-link">0968369384</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-actions-new">
+                    <a href="cv.pdf" class="btn secondary" download>Tải CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Career Objective Section -->
+    <section id="resume" class="section resume-section">
+        <div class="section-title">
+            <h2>Học vấn &amp; <span>Mục tiêu nghề nghiệp</span></h2>
+        </div>
+        <div class="resume-grid">
+            <div class="resume-card glass-panel">
+                <div class="resume-header">
+                    <div class="resume-icon"><i class="ph ph-graduation-cap"></i></div>
+                    <h3>Học vấn &amp; Kỹ năng mềm</h3>
+                </div>
+                <div class="edu-item">
+                    <div class="edu-top">
+                        <h4>FPT Polytechnic - HCM</h4>
+                        <span class="edu-time">2025 - nay</span>
+                    </div>
+                    <p class="edu-major">Chuyên ngành: Lập trình Web</p>
+                    <div class="edu-gpa">
+                        <i class="ph-fill ph-medal"></i> GPA: 3.6 / 4.0
+                    </div>
+                </div>
+                <div class="soft-skills-block">
+                    <h4>Kỹ năng mềm</h4>
+                    <div class="soft-skills-tags">
+                        <span class="soft-skill-pill">Làm việc nhóm</span>
+                        <span class="soft-skill-pill">Giải quyết vấn đề</span>
+                        <span class="soft-skill-pill">Tự học &amp; tìm hiểu công nghệ mới</span>
+                        <span class="soft-skill-pill">Quản lý thời gian</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-card glass-panel">
+                <div class="resume-header">
+                    <div class="resume-icon"><i class="ph ph-target"></i></div>
+                    <h3>Mục tiêu nghề nghiệp</h3>
+                </div>
+                <div class="career-list">
+                    <div class="career-item">
+                        <h4>Ngắn hạn (3 tháng đầu)</h4>
+                        <p>Làm việc ở vị trí Thực tập sinh Web Developer, nâng cao kỹ năng phát triển Frontend và
+                            Backend với JavaScript/TypeScript, Node.js, MySQL; rèn luyện quy trình Git/GitHub, làm việc
+                            nhóm và hoàn thiện 2–3 dự án web thực tế.</p>
+                    </div>
+                    <div class="career-item">
+                        <h4>Dài hạn (2–3 năm)</h4>
+                        <p>Trở thành Web Developer có chuyên môn vững, đủ năng lực phân tích, phát triển và triển khai
+                            website hoàn chỉnh ở các vị trí Frontend, Backend, REST API và Database, đồng thời tham gia
+                            thiết kế và phát triển sản phẩm thực tế.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-title">
+            <h2>Công nghệ &amp; <span>Kỹ năng</span></h2>
+        </div>
+
+        <div class="skills-categories">
+            <!-- Category 1: Languages -->
+            <div class="skills-category">
+                <h3 class="skills-category-title"><i class="ph ph-code"></i> Ngôn ngữ lập trình &amp; Markup</h3>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel" style="--animation-order: 1;">
+                        <i class="ph-fill ph-file-html icon-html"></i>
+                        <h3>HTML5</h3>
+                        <p>Cấu trúc ngữ nghĩa</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 2;">
+                        <i class="ph-fill ph-file-css icon-css"></i>
+                        <h3>CSS3</h3>
+                        <p>Flexbox, Grid &amp; Animation</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 3;">
+                        <i class="ph-fill ph-file-js icon-js"></i>
+                        <h3>JavaScript</h3>
+                        <p>ES6+, Xử lý DOM</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 4;">
+                        <i class="ph-fill ph-file-ts icon-ts"></i>
+                        <h3>TypeScript</h3>
+                        <p>JavaScript định kiểu tĩnh</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 5;">
+                        <i class="ph-fill ph-file-code icon-php"></i>
+                        <h3>PHP</h3>
+                        <p>Phát triển Web Backend</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 2: Frameworks, Libraries & Runtime -->
+            <div class="skills-category">
+                <h3 class="skills-category-title"><i class="ph ph-stack"></i> Framework, Thư viện &amp; Runtime</h3>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel" style="--animation-order: 1;">
+                        <i class="devicon-react-original icon-react"></i>
+                        <h3>React</h3>
+                        <p>Thư viện xây dựng UI</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 2;">
+                        <i class="devicon-nextjs-plain icon-nextjs"></i>
+                        <h3>Next.js</h3>
+                        <p>Framework React / SSR</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 3;">
+                        <i class="devicon-angular-plain icon-angular"></i>
+                        <h3>Angular</h3>
+                        <p>Framework Frontend</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 4;">
+                        <i class="devicon-tailwindcss-original icon-tailwind"></i>
+                        <h3>Tailwind CSS</h3>
+                        <p>CSS theo hướng Utility-first</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 5;">
+                        <i class="devicon-express-original icon-express"></i>
+                        <h3>Express.js</h3>
+                        <p>Framework REST API</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 6;">
+                        <i class="ph ph-code icon-node"></i>
+                        <h3>Node.js</h3>
+                        <p>Môi trường JS phía Server</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 3: Databases -->
+            <div class="skills-category">
+                <h3 class="skills-category-title"><i class="ph ph-database"></i> Cơ sở dữ liệu</h3>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel" style="--animation-order: 1;">
+                        <i class="devicon-postgresql-plain icon-postgresql"></i>
+                        <h3>PostgreSQL</h3>
+                        <p>Cơ sở dữ liệu quan hệ</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 2;">
+                        <i class="devicon-mysql-plain icon-mysql"></i>
+                        <h3>MySQL</h3>
+                        <p>Cơ sở dữ liệu quan hệ</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 3;">
+                        <i class="devicon-mongodb-plain icon-mongodb"></i>
+                        <h3>MongoDB</h3>
+                        <p>Cơ sở dữ liệu NoSQL</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category 4: Architecture & Tools -->
+            <div class="skills-category">
+                <h3 class="skills-category-title"><i class="ph ph-wrench"></i> Kiến trúc &amp; Công cụ</h3>
+                <div class="skills-grid">
+                    <div class="skill-card glass-panel" style="--animation-order: 1;">
+                        <i class="devicon-git-plain icon-git"></i>
+                        <h3>Git / GitHub</h3>
+                        <p>Quản lý mã nguồn &amp; làm việc nhóm</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 2;">
+                        <i class="ph ph-cube icon-oop"></i>
+                        <h3>Lập trình OOP</h3>
+                        <p>Thiết kế hướng đối tượng</p>
+                    </div>
+                    <div class="skill-card glass-panel" style="--animation-order: 3;">
+                        <i class="ph ph-tree-structure icon-mvc"></i>
+                        <h3>Mô hình MVC</h3>
+                        <p>Tổ chức kiến trúc ứng dụng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="section-title">
+            <h2>Dự án <span>Nổi bật</span></h2>
+        </div>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-panel">
+                <div class="project-image">
+                    <img src="./project-agrigreen.jpg" alt="Giao diện dự án AgriGreen" loading="lazy">
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span>6/2026 - 8/2026</span>
+                        <span>Dự án nhóm (04 thành viên)</span>
+                    </div>
+                    <h3>AgriGreen — Sàn thương mại điện tử nông sản</h3>
+                    <p>Nền tảng marketplace đa nhà cung cấp kết nối người bán nông sản sạch với khách hàng trên kiến
+                        trúc PHP MVC; hỗ trợ mở gian hàng, quản lý sản phẩm, đặt hàng, tích hợp Trợ lý AI (Gemini) và
+                        chat trực tiếp.
+                    </p>
+                    <div class="project-role">
+                        <strong>Vai trò (Team Leader):</strong> Lên ý tưởng, phân công nhóm; phác thảo Use Case &amp;
+                        ERD; thiết kế CSDL; code quản lý sản phẩm, biến thể, xuất nhập kho, người dùng và kiểm thử.
+                    </div>
+                    <div class="tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PHP MVC</span><span>MySQL</span><span>Gemini AI</span><span>Git/GitHub</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sidang29092004/AgriGreen-Website" target="_blank" rel="noopener noreferrer" class="btn-sm"><i class="ph ph-github-logo"></i> Mã nguồn</a>
+                        <a href="https://otakuminihub.io.vn/" target="_blank" rel="noopener noreferrer" class="btn-sm primary"><i class="ph ph-arrow-square-out"></i> Xem Demo</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card glass-panel">
+                <div class="project-image">
+                    <img src="./project-flashcard.jpg" alt="Giao diện dự án Flashcards Language" loading="lazy">
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span>9/2026 - 10/2026</span>
+                        <span>Dự án cá nhân</span>
+                    </div>
+                    <h3>Flashcards Language — Website học từ vựng</h3>
+                    <p>Website hỗ trợ tạo và quản lý bộ flashcard, học từ vựng theo phương pháp Spaced Repetition,
+                        import Excel, tạo thẻ bằng Trợ lý AI (Gemini), theo dõi tiến độ và chia sẻ cộng đồng.
+                    </p>
+                    <div class="project-role">
+                        <strong>Vai trò (Full-stack):</strong> Phân tích yêu cầu, thiết kế Use Case &amp; ERD; xây
+                        dựng giao diện Frontend, Backend REST API, kết nối MongoDB, kiểm thử và quản lý Git/GitHub.
+                    </div>
+                    <div class="tags">
+                        <span>HTML/CSS</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Gemini AI</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sidang29092004/DuAnFlashCard" target="_blank" rel="noopener noreferrer" class="btn-sm"><i class="ph ph-github-logo"></i> Mã nguồn</a>
+                        <a href="https://book.otakuminihub.io.vn/" target="_blank" rel="noopener noreferrer" class="btn-sm primary"><i class="ph ph-arrow-square-out"></i> Xem Demo</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 3 -->
+            <div class="project-card glass-panel">
+                <div class="project-image">
+                    <img src="./project-homnayangi.jpg" alt="Giao diện dự án Hôm Nay Ăn Gì?" loading="lazy">
+                </div>
+                <div class="project-info">
+                    <div class="project-meta">
+                        <span>9/2026 - 10/2026</span>
+                        <span>Dự án nhóm (04 thành viên)</span>
+                    </div>
+                    <h3>Hôm Nay Ăn Gì? — Website gợi ý món ăn</h3>
+                    <p>Website hỗ trợ người dùng lựa chọn món ăn dựa trên ngân sách, nguyên liệu sẵn có và sở thích; xem
+                        thông tin nguyên liệu, lưu món yêu thích và chia sẻ món ăn với cộng đồng.
+                    </p>
+                    <div class="project-role">
+                        <strong>Vai trò (Team Leader):</strong> Lên ý tưởng, phân công nhóm; phác thảo Use Case &amp;
+                        ERD; thiết kế CSDL; code tính năng Random món ăn, quản lý danh mục và kiểm thử.
+                    </div>
+                    <div class="tags">
+                        <span>HTML</span><span>Tailwind CSS</span><span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Git/GitHub</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/sidang29092004/HomNayNauGi" target="_blank" rel="noopener noreferrer" class="btn-sm"><i class="ph ph-github-logo"></i> Mã nguồn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="section-title">
+            <h2>Liên hệ <span>với tôi</span></h2>
+        </div>
+        <div class="contact-container glass-panel">
+            <div class="contact-info">
+                <h3>Thông tin liên hệ</h3>
+                <p>Vui lòng gửi email hoặc liên hệ qua biểu mẫu bên cạnh để trao đổi về công việc và dự án.</p>
+                <div class="info-item">
+                    <i class="ph ph-envelope-simple"></i>
+                    <a href="mailto:nguyensidangdev@gmail.com" class="contact-link">nguyensidangdev@gmail.com</a>
+                </div>
+                <div class="info-item">
+                    <i class="ph ph-map-pin"></i>
+                    <span>Việt Nam</span>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/sidang29092004" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="ph-fill ph-github-logo"></i></a>
+                    <a href="https://www.facebook.com/share/1bewBAWdNS/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <input type="text" placeholder="Họ và tên của bạn" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email của bạn" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Nội dung tin nhắn" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn primary submit-btn">Gửi tin nhắn <i
+                        class="ph ph-paper-plane-right"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Nguyễn Sĩ Đang — Web Developer.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
